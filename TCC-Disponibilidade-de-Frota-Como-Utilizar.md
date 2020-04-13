@@ -1,4 +1,4 @@
-Para consulta de toda fase de treinamento e de testes de modelo, utilizar o jupyter notebook com a descrição de TCC.
+Para consulta de toda fase de treinamento e de testes de modelo, utilizar o jupyter notebook com a descrição de TCC - Notebook Final.
 
 Os arquivos .py são todos utilizações daquilo que foi discutido na dissertação e no notebook.
 
